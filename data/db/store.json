@@ -1,0 +1,230 @@
+{
+  "adminPasscodeHash": null,
+  "admins": [
+    {
+      "uid": "admin_technochilde",
+      "email": "technochilde@gmail.com",
+      "name": "Platform Owner",
+      "role": "super_admin",
+      "createdAt": "2026-12-16T06:41:21.597Z"
+    }
+  ],
+  "users": [],
+  "categories": [
+    {
+      "id": "cat_birthday",
+      "slug": "birthday",
+      "name": "Birthday Surprise",
+      "tagline": "4-act Cupid bow & blossom tree film + full interactive birthday party",
+      "description": "Draw the Cupid bow to strike a beating heart and bloom into a golden heart-shaped blossom tree—then step straight into an interactive celebration with a blow-out candle cake, wish balloons, gift box reveal, heartfelt letter, photo booth & treat vouchers.",
+      "icon": "Cake",
+      "basePrice": 499,
+      "defaultTheme": "celebration-experience",
+      "isActive": true,
+      "sortOrder": 1,
+      "features": [
+        "4-Act Cupid Bow, Rose Flood & Heart Blossom Tree Film",
+        "Interactive 4-Flavor Cake & Microphone Candle Blowing",
+        "Poppable Wish Balloons, Gift Box & Personal Birthday Letter",
+        "Photo Gallery, Photo Booth Strips, Voice Note & Vouchers"
+      ],
+      "updatedAt": "2026-12-17T10:35:00.000Z"
+    },
+    {
+      "id": "cat_valentine",
+      "slug": "valentine",
+      "name": "Valentine's Day Surprise",
+      "tagline": "Candlelit romance, love coupons & heartfelt keepsakes",
+      "description": "Deep romantic themes, floating rose petals, interactive couple touch aura, love jar reasons & redeemable date coupons.",
+      "icon": "Heart",
+      "basePrice": 599,
+      "defaultTheme": "eternal-love-letter",
+      "isActive": true,
+      "sortOrder": 2,
+      "features": [
+        "3D Wax-Sealed Envelope Opening",
+        "Interactive Flower Bouquet & Love Notes",
+        "Our Story Memory Book & Polaroid Gallery",
+        "Our Places, Dreams & Vinyl Music Player"
+      ],
+      "updatedAt": "2026-12-17T10:10:30.026Z"
+    },
+    {
+      "id": "cat_marriage_anniv",
+      "slug": "marriage-anniversary",
+      "name": "Marriage Anniversary Surprise",
+      "tagline": "Honor your vows, milestones & cherished years together",
+      "description": "Celebrate your wedding anniversary with live time-together counter, vows letter, photo timeline & surprise video box.",
+      "icon": "Gem",
+      "basePrice": 699,
+      "defaultTheme": "our-forever-story",
+      "isActive": true,
+      "sortOrder": 3,
+      "features": [
+        "Animated Wedding Rings & Date Reveal",
+        "Visual Our Journey Timeline & Milestones",
+        "Heirloom Wedding Album & First Meeting Story",
+        "Anniversary Letter, Music & Future Vision"
+      ],
+      "updatedAt": "2026-12-17T10:10:30.026Z"
+    },
+    {
+      "id": "cat_love_anniv",
+      "slug": "love-anniversary",
+      "name": "Love Anniversary",
+      "tagline": "Every month & year of your love story in one magic link",
+      "description": "Tailored for dating anniversaries with custom couple songs, secret scratch-off notes & interactive couple vouchers.",
+      "icon": "Sparkles",
+      "basePrice": 549,
+      "defaultTheme": "crimson",
+      "isActive": false,
+      "sortOrder": 4,
+      "features": [
+        "Live Relationship Timer",
+        "Scratch-off Secret Note",
+        "Custom Song Upload",
+        "Mobile & Desktop Ready"
+      ],
+      "updatedAt": "2026-12-17T10:10:30.026Z"
+    },
+    {
+      "id": "cat_proposal",
+      "slug": "proposal",
+      "name": "Proposal Surprise",
+      "tagline": "Lead up to your unforgettable 'Will You Be Mine?' moment",
+      "description": "Build suspense chapter by chapter—from heartfelt confession letter and shared memories to the final ring/video gift reveal.",
+      "icon": "Crown",
+      "basePrice": 799,
+      "defaultTheme": "the-big-question",
+      "isActive": true,
+      "sortOrder": 5,
+      "features": [
+        "Cinematic Intro & Mystery Message Reveal",
+        "Velvet Box Engagement Ring Animation",
+        "Special Memories & Romantic Countdown",
+        "Interactive \"Will You Marry Me?\" Finale"
+      ],
+      "updatedAt": "2026-12-17T10:10:30.026Z"
+    },
+    {
+      "id": "cat_special",
+      "slug": "special-occasion",
+      "name": "Other Special Occasions",
+      "tagline": "Graduations, apologies, long-distance love & milestones",
+      "description": "Fully flexible digital keepsake for any heartfelt occasion with customizable headlines, banners, photos, audio & video.",
+      "icon": "Gift",
+      "basePrice": 499,
+      "defaultTheme": "sunset",
+      "isActive": false,
+      "sortOrder": 6,
+      "features": [
+        "Fully Custom Headlines",
+        "Media Folder Vault",
+        "Instant Link Sharing",
+        "Zero Recipient Login"
+      ],
+      "updatedAt": "2026-12-17T10:10:30.026Z"
+    }
+  ],
+  "packages": [
+    {
+      "id": "pkg_silver",
+      "name": "Sweet Keepsake",
+      "description": "Everything you need for a memorable personalized surprise link.",
+      "price": 499,
+      "maxPhotos": 8,
+      "maxVideos": 1,
+      "customAudio": true,
+      "validityDays": 180,
+      "isActive": true,
+      "isPopular": false,
+      "features": [
+        "1 Custom Surprise Project & Unique URL",
+        "Up to 8 Memory Polaroids",
+        "Custom Intro & Background Music",
+        "All 14 Themes & Interactive Animations",
+        "6 Months Active Cloud Hosting"
+      ],
+      "updatedAt": "2026-12-16T06:41:21.597Z",
+      "allowedThemes": [
+        "celebration-experience",
+        "eternal-love-letter",
+        "our-forever-story",
+        "the-big-question"
+      ]
+    },
+    {
+      "id": "pkg_gold",
+      "name": "Romantic Signature",
+      "description": "Our most loved package with celebration video & unlimited love notes.",
+      "price": 799,
+      "maxPhotos": 20,
+      "maxVideos": 3,
+      "customAudio": true,
+      "validityDays": 365,
+      "isActive": true,
+      "isPopular": true,
+      "features": [
+        "1 Custom Surprise Project & Regeneratable URL",
+        "Up to 20 Memory Polaroids",
+        "Celebration Video + Gift Box Video",
+        "Media Folder Vault (MP3, MP4, Photos)",
+        "1 Year Active Cloud Hosting + Priority Support"
+      ],
+      "updatedAt": "2026-12-16T06:41:21.597Z",
+      "allowedThemes": [
+        "celebration-experience",
+        "eternal-love-letter",
+        "our-forever-story",
+        "the-big-question"
+      ]
+    },
+    {
+      "id": "pkg_royal",
+      "name": "Forever Royal Edition",
+      "description": "Maximum media capacity and lifetime keepsake hosting.",
+      "price": 1299,
+      "maxPhotos": 50,
+      "maxVideos": 10,
+      "customAudio": true,
+      "validityDays": 3650,
+      "isActive": true,
+      "isPopular": false,
+      "features": [
+        "Extended Multi-Media Vault Capacity",
+        "Up to 50 Memory Polaroids",
+        "Multiple HD Videos & Custom Audio Clips",
+        "Optional Partner Passcode Lock",
+        "Lifetime Cloud Keepsake Preservation"
+      ],
+      "updatedAt": "2026-12-16T06:41:21.597Z",
+      "allowedThemes": [
+        "celebration-experience",
+        "eternal-love-letter",
+        "our-forever-story",
+        "the-big-question"
+      ]
+    }
+  ],
+  "orders": [],
+  "payments": [],
+  "surpriseProjects": [],
+  "platformSettings": {
+    "brandName": "LoveWish",
+    "tagline": "Personalized Digital Surprises Crafted With Love",
+    "upiId": "lovewish.pay@upi",
+    "upiQrUrl": "",
+    "upiMerchantName": "LoveWish Surprises",
+    "paymentInstructions": "1. Open Google Pay, PhonePe, Paytm, BHIM, or any UPI app and scan the QR code or tap Pay via UPI App.\n2. Verify the account holder name and exact payable amount before confirming.\n3. Enter your 12-digit UTR / UPI Reference Number and upload your payment screenshot.\n4. Your dashboard login credentials are activated only after Super Admin manually verifies your payment.",
+    "supportEmail": "support@lovewish.in",
+    "supportPhone": "+91 98765 43210",
+    "whatsappNumber": "919876543210",
+    "heroBannerTitle": "Turn Your Favorite Memories Into A Living Love Story",
+    "heroBannerSubtitle": "Design an interactive, music-filled digital surprise for Birthdays, Valentine's Day, Anniversaries, and Proposals — delivered in one private sharing link.",
+    "updatedAt": "2026-12-16T06:41:21.597Z"
+  },
+  "activityLogs": [],
+  "setupTokens": {},
+  "mediaOwners": {},
+  "privateMedia": {}
+}
